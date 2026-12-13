@@ -6,7 +6,7 @@ This project tests how much of an image’s original content survives a round tr
 
 | Original | Reconstruction, σ = 0.2 | Reconstruction, σ = 0.8 |
 | :---: | :---: | :---: |
-| ![Original image](demonstration/original/img_000005_original.png) | ![Reconstruction at low noise](demonstration/reconstructed/img_000005_s0.20_recon.png) | ![Reconstruction at high noise](demonstration/reconstructed/img_000005_s0.80_recon.png) |
+| ![Original image](demonstration/original/img_000005_original.png) | ![Reconstruction at low noise](demonstration/reconstructed/img_000005_s0.20_recon.png) | ![Reconstruction at high noise](demonstration/reconstructed/img_000005_s0.80.png) |
 
 ## How the experiment works
 
